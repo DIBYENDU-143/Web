@@ -1,1 +1,2 @@
-# Web
+# WebCalculator
+My simple project
